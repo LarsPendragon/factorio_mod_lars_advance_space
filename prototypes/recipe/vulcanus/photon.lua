@@ -27,7 +27,7 @@ data:extend({
     -- 光子捕获
     type = "recipe",
     name = "lars-photon-catch",
-    icon = "__lars_advance_space__/graphics/from-other-mods/space-exploration/icon-starfield-sparse.png",
+    icon = "__lars_advance_space_graphics__/graphics/from-other-mods/space-exploration/icon-starfield-sparse.png",
     icon_size = 64,
     categories = {"lars-ray-receiver"},
     subgroup = "lars-particle",
@@ -46,7 +46,7 @@ data:extend({
     -- 光子催化剂
     type = "recipe",
     name = "lars-photon-catalysator",
-    icon = "__lars_advance_space__/graphics/from-other-mods/space-exploration/icon-material-2.png",
+    icon = "__lars_advance_space_graphics__/graphics/from-other-mods/space-exploration/icon-material-2.png",
     icon_size = 64,
     categories = {"lars-particle-process"},
     subgroup = "lars-particle",
@@ -69,7 +69,7 @@ data:extend({
     -- 硅酸钇光容器
     type = "recipe",
     name = "lars-yttrium-silicate",
-    icon = "__lars_advance_space__/graphics/from-other-mods/space-exploration/icon-observation-frame.png",
+    icon = "__lars_advance_space_graphics__/graphics/from-other-mods/space-exploration/icon-observation-frame.png",
     icon_size = 64,
     categories = {"lars-metallurgy"},
     subgroup = "lars-particle",
@@ -92,7 +92,7 @@ data:extend({
     -- 光存储
     type = "recipe",
     name = "lars-photon-storage",
-    icon = "__lars_advance_space__/graphics/from-other-mods/space-exploration/icon-observation-frame-infrared.png",
+    icon = "__lars_advance_space_graphics__/graphics/from-other-mods/space-exploration/icon-observation-frame-infrared.png",
     icon_size = 64,
     categories = {"lars-particle-process"},
     subgroup = "lars-particle",
@@ -114,7 +114,7 @@ data:extend({
     -- 光提取
     type = "recipe",
     name = "lars-photon-extract",
-    icon = "__lars_advance_space__/graphics/from-other-mods/space-exploration/icon-observation-frame.png",
+    icon = "__lars_advance_space_graphics__/graphics/from-other-mods/space-exploration/icon-observation-frame.png",
     icon_size = 64,
     categories = {"lars-particle-process"},
     subgroup = "lars-particle",
@@ -136,7 +136,7 @@ data:extend({
     -- 光电基板
     type = "recipe",
     name = "lars-photoelectric-plate",
-    icon = "__lars_advance_space__/graphics/from-other-mods/space-exploration/icon-naquium-processor.png",
+    icon = "__lars_advance_space_graphics__/graphics/from-other-mods/space-exploration/icon-naquium-processor.png",
     icon_size = 64,
     categories = {"crafting"},
     subgroup = "lars-particle",

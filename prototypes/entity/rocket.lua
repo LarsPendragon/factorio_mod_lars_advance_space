@@ -818,7 +818,7 @@ data.extend({
     --[[
     rocket_shadow_sprite = {
       draw_as_shadow = true,
-      filename = "__lars_advance_space__/graphics/from-other-mods/space-exploration/entity/rocket-launch-pad/09-rocket-shadow/09-rocket-shadow.png",
+      filename = "__lars_advance_space_graphics__/graphics/from-other-mods/space-exploration/entity/rocket-launch-pad/09-rocket-shadow/09-rocket-shadow.png",
       height = 128,
       priority = "medium",
       shift = {
@@ -828,7 +828,7 @@ data.extend({
       width = 394
     },
     rocket_sprite = {
-      filename = "__lars_advance_space__/graphics/from-other-mods/space-exploration/entity/rocket-launch-pad/02-11-rocket/02-rocket.png",
+      filename = "__lars_advance_space_graphics__/graphics/from-other-mods/space-exploration/entity/rocket-launch-pad/02-11-rocket/02-rocket.png",
       height = 394,
       shift = {
         0,
@@ -840,7 +840,7 @@ data.extend({
 
     rocket_sprite = util.add_shift_offset(util.by_pixel(0, 32*3.5), --util.mul_shift(rocket_rise_offset, -1),
     {
-      filename = "__lars_advance_space__/graphics/from-other-mods/space-exploration/entity/rocket-launch-pad/02-rocket.png",
+      filename = "__lars_advance_space_graphics__/graphics/from-other-mods/space-exploration/entity/rocket-launch-pad/02-rocket.png",
       width = 310,
       height = 950,
       shift = util.by_pixel(-5, -27),
@@ -849,7 +849,7 @@ data.extend({
 
     rocket_shadow_sprite = util.add_shift_offset(util.by_pixel(-146, -120),
     {
-      filename = "__lars_advance_space__/graphics/from-other-mods/space-exploration/entity/rocket-launch-pad/09-rocket-shadow.png",
+      filename = "__lars_advance_space_graphics__/graphics/from-other-mods/space-exploration/entity/rocket-launch-pad/09-rocket-shadow.png",
       priority = "medium",
       width = 788,
       height = 256,
@@ -861,7 +861,7 @@ data.extend({
 
     rocket_glare_overlay_sprite = util.add_shift_offset(util.by_pixel(0, 112+112),
     {
-      filename = "__lars_advance_space__/graphics/from-other-mods/space-exploration/entity/rocket-launch-pad/03-rocket-over-glare.png",
+      filename = "__lars_advance_space_graphics__/graphics/from-other-mods/space-exploration/entity/rocket-launch-pad/03-rocket-over-glare.png",
       blend_mode = "additive",
       width = 954,
       height = 954,
@@ -870,7 +870,7 @@ data.extend({
     }),
     rocket_smoke_top1_animation = util.add_shift_offset(util.by_pixel(0-66, -112+28+232+32),
     {
-      filename = "__lars_advance_space__/graphics/from-other-mods/space-exploration/entity/rocket-launch-pad/12-rocket-smoke.png",
+      filename = "__lars_advance_space_graphics__/graphics/from-other-mods/space-exploration/entity/rocket-launch-pad/12-rocket-smoke.png",
       priority = "medium",
       tint = { r = 0.8, g = 0.8, b = 1, a = 0.8 },
       --tint = { r = 1, g = 0, b = 0, a = 0.8 },
@@ -884,7 +884,7 @@ data.extend({
     }),
     rocket_smoke_top2_animation = util.add_shift_offset(util.by_pixel(0+17, -112+28+265+32),
     {
-      filename = "__lars_advance_space__/graphics/from-other-mods/space-exploration/entity/rocket-launch-pad/12-rocket-smoke.png",
+      filename = "__lars_advance_space_graphics__/graphics/from-other-mods/space-exploration/entity/rocket-launch-pad/12-rocket-smoke.png",
       priority = "medium",
       tint = { r = 0.8, g = 0.8, b = 1, a = 0.8 },
       --tint = { r = 0, g = 1, b = 0, a = 0.8 },
@@ -898,7 +898,7 @@ data.extend({
     }),
     rocket_smoke_top3_animation = util.add_shift_offset(util.by_pixel(0+48, -112+28+252+32),
     {
-      filename = "__lars_advance_space__/graphics/from-other-mods/space-exploration/entity/rocket-launch-pad/12-rocket-smoke.png",
+      filename = "__lars_advance_space_graphics__/graphics/from-other-mods/space-exploration/entity/rocket-launch-pad/12-rocket-smoke.png",
       priority = "medium",
       tint = { r = 0.8, g = 0.8, b = 1, a = 0.8 },
       --tint = { r = 0, g = 0, b = 1, a = 0.8 },
@@ -913,7 +913,7 @@ data.extend({
 
     rocket_smoke_bottom1_animation = util.add_shift_offset(util.by_pixel(0-69, -112+28+205+32),
     {
-      filename = "__lars_advance_space__/graphics/from-other-mods/space-exploration/entity/rocket-launch-pad/12-rocket-smoke.png",
+      filename = "__lars_advance_space_graphics__/graphics/from-other-mods/space-exploration/entity/rocket-launch-pad/12-rocket-smoke.png",
       priority = "medium",
       tint = { r = 0.8, g = 0.8, b = 1, a = 0.7 },
       --tint = { r = 1, g = 1, b = 0, a = 0.8 },
@@ -927,7 +927,7 @@ data.extend({
     }),
     rocket_smoke_bottom2_animation = util.add_shift_offset(util.by_pixel(0+62, -112+28+207+32),
     {
-      filename = "__lars_advance_space__/graphics/from-other-mods/space-exploration/entity/rocket-launch-pad/12-rocket-smoke.png",
+      filename = "__lars_advance_space_graphics__/graphics/from-other-mods/space-exploration/entity/rocket-launch-pad/12-rocket-smoke.png",
       priority = "medium",
       tint = { r = 0.8, g = 0.8, b = 1, a = 0.7 },
       --tint = { r = 0, g = 1, b = 1, a = 0.8 },
@@ -941,7 +941,7 @@ data.extend({
     }),
     rocket_flame_animation = util.add_shift_offset(util.by_pixel(-1, 280-16),
     {
-      filename = "__lars_advance_space__/graphics/from-other-mods/space-exploration/entity/rocket-launch-pad/10-jet-flame.png",
+      filename = "__lars_advance_space_graphics__/graphics/from-other-mods/space-exploration/entity/rocket-launch-pad/10-jet-flame.png",
       priority = "medium",
       blend_mode = "additive",
       width = 172,
@@ -954,7 +954,7 @@ data.extend({
     }),
     rocket_flame_left_animation = util.add_shift_offset(util.by_pixel(-32-28+3, 280-68+1),
     {
-      filename = "__lars_advance_space__/graphics/from-other-mods/space-exploration/entity/rocket-launch-pad/10-jet-flame.png",
+      filename = "__lars_advance_space_graphics__/graphics/from-other-mods/space-exploration/entity/rocket-launch-pad/10-jet-flame.png",
       priority = "medium",
       blend_mode = "additive",
       width = 172,
@@ -969,7 +969,7 @@ data.extend({
 
     rocket_flame_right_animation = util.add_shift_offset(util.by_pixel(32+16, 280-50),
     {
-      filename = "__lars_advance_space__/graphics/from-other-mods/space-exploration/entity/rocket-launch-pad/10-jet-flame.png",
+      filename = "__lars_advance_space_graphics__/graphics/from-other-mods/space-exploration/entity/rocket-launch-pad/10-jet-flame.png",
       priority = "medium",
       blend_mode = "additive",
       width = 172,

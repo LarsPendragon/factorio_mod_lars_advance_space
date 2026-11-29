@@ -57,7 +57,7 @@ data:extend({
     -- 射线接收器
     type = "recipe",
     name = "lars-space-ray-receiver",
-    icon = "__lars_advance_space__/graphics/from-other-mods/space-exploration/icon-telescope-radio.png",
+    icon = "__lars_advance_space_graphics__/graphics/from-other-mods/space-exploration/icon-telescope-radio.png",
     icon_size = 64,
     categories = {"crafting"},
     energy_required = 1,

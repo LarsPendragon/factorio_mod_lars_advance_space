@@ -3,7 +3,7 @@ data:extend({
   {
     type = "technology",
     name = "lars-space-ray-catch",
-    icon = "__lars_advance_space__/graphics/from-other-mods/space-exploration/technology-telescope-radio.png",
+    icon = "__lars_advance_space_graphics__/graphics/from-other-mods/space-exploration/technology-telescope-radio.png",
     icon_size = 128,
     prerequisites = {
       "bob-radar-3",
@@ -40,7 +40,7 @@ data:extend({
   {
     type = "technology",
     name = "lars-space-ray-ammo-change",
-    icon = "__lars_advance_space__/graphics/from-other-mods/space-exploration/technology-telescope-radio.png",
+    icon = "__lars_advance_space_graphics__/graphics/from-other-mods/space-exploration/technology-telescope-radio.png",
     icon_size = 128,
     prerequisites = {
       "lars-space-ray-catch",

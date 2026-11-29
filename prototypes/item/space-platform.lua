@@ -20,7 +20,7 @@ data:extend({
     -- 强化玻璃
     type = "item",
     name = "lars-toughened-glass",
-    icon = "__lars_advance_space__/graphics/from-other-mods/space-exploration/icon-glass-stacked.png",
+    icon = "__lars_advance_space_graphics__/graphics/from-other-mods/space-exploration/icon-glass-stacked.png",
     icon_size = 64,
     subgroup = "angels-glass-casting",
     order = "e",

@@ -1,7 +1,7 @@
 
 local particlelaboratory_pipe_pictures = {
   north = {
-    filename = "__lars_advance_space__/graphics/from-other-mods/space-exploration/entity/gravimetrics-laboratory/pipe-top.png",
+    filename = "__lars_advance_space_graphics__/graphics/from-other-mods/space-exploration/entity/gravimetrics-laboratory/pipe-top.png",
     width = 128,
     height = 128,
     priority = "extra-high",
@@ -9,7 +9,7 @@ local particlelaboratory_pipe_pictures = {
     scale = 0.5,
   },
   east = {
-    filename = "__lars_advance_space__/graphics/from-other-mods/space-exploration/entity/gravimetrics-laboratory/pipe-right.png",
+    filename = "__lars_advance_space_graphics__/graphics/from-other-mods/space-exploration/entity/gravimetrics-laboratory/pipe-right.png",
     width = 46,
     height = 68,
     priority = "extra-high",
@@ -17,7 +17,7 @@ local particlelaboratory_pipe_pictures = {
     scale = 0.5,
   },
   south = {
-    filename = "__lars_advance_space__/graphics/from-other-mods/space-exploration/entity/gravimetrics-laboratory/pipe-bottom.png",
+    filename = "__lars_advance_space_graphics__/graphics/from-other-mods/space-exploration/entity/gravimetrics-laboratory/pipe-bottom.png",
     width = 70,
     height = 44,
     priority = "extra-high",
@@ -25,7 +25,7 @@ local particlelaboratory_pipe_pictures = {
     scale = 0.5,
   },
   west = {
-    filename = "__lars_advance_space__/graphics/from-other-mods/space-exploration/entity/gravimetrics-laboratory/pipe-left.png",
+    filename = "__lars_advance_space_graphics__/graphics/from-other-mods/space-exploration/entity/gravimetrics-laboratory/pipe-left.png",
     width = 46,
     height = 74,
     priority = "extra-high",
@@ -39,7 +39,7 @@ data:extend({
   {
     type = "item",
     name = "lars-particle-laboratory",
-    icon = "__lars_advance_space__/graphics/from-other-mods/space-exploration/icon-gravimetrics-laboratory.png",
+    icon = "__lars_advance_space_graphics__/graphics/from-other-mods/space-exploration/icon-gravimetrics-laboratory.png",
     icon_size = 64,
     subgroup = "lars-particle-machine",
     order = "a",
@@ -50,7 +50,7 @@ data:extend({
   {
     type = "assembling-machine",
     name = "lars-particle-laboratory",
-    icon = "__lars_advance_space__/graphics/from-other-mods/space-exploration/icon-gravimetrics-laboratory.png",
+    icon = "__lars_advance_space_graphics__/graphics/from-other-mods/space-exploration/icon-gravimetrics-laboratory.png",
     icon_size = 64,
     flags = {"placeable-neutral","placeable-player", "player-creation"},
     minable = {hardness = 0.2, mining_time = 1, result = "lars-particle-laboratory"},
@@ -127,7 +127,7 @@ data:extend({
         layers =
         {
           {
-            filename = "__lars_advance_space__/graphics/from-other-mods/space-exploration/entity/gravimetrics-laboratory/gravimetrics-laboratory.png",
+            filename = "__lars_advance_space_graphics__/graphics/from-other-mods/space-exploration/entity/gravimetrics-laboratory/gravimetrics-laboratory.png",
             priority = "high",
             width = 3360/10,
             height = 2304/6,
@@ -139,7 +139,7 @@ data:extend({
           },
           {
             draw_as_shadow = true,
-            filename = "__lars_advance_space__/graphics/from-other-mods/space-exploration/entity/gravimetrics-laboratory/gravimetrics-laboratory-shadow.png",
+            filename = "__lars_advance_space_graphics__/graphics/from-other-mods/space-exploration/entity/gravimetrics-laboratory/gravimetrics-laboratory-shadow.png",
             priority = "high",
             width = 4480/10,
             height = 1500/6,
@@ -174,7 +174,7 @@ data:extend({
           apply_recipe_tint = "primary",
           animation =
           {
-            filename = "__lars_advance_space__/graphics/from-other-mods/space-exploration/entity/gravimetrics-laboratory/gravimetrics-laboratory-tint.png",
+            filename = "__lars_advance_space_graphics__/graphics/from-other-mods/space-exploration/entity/gravimetrics-laboratory/gravimetrics-laboratory-tint.png",
             width = 3360/10,
             height = 2304/6,
             frame_count = 60,
@@ -189,7 +189,7 @@ data:extend({
           apply_recipe_tint = "secondary",
           animation =
           {
-            filename = "__lars_advance_space__/graphics/from-other-mods/space-exploration/entity/gravimetrics-laboratory/gravimetrics-laboratory-tint-2.png",
+            filename = "__lars_advance_space_graphics__/graphics/from-other-mods/space-exploration/entity/gravimetrics-laboratory/gravimetrics-laboratory-tint-2.png",
             width = 112,
             height = 112,
             frame_count = 1,
@@ -205,7 +205,7 @@ data:extend({
           apply_tint = "status",
           animation =
           {
-            filename = "__lars_advance_space__/graphics/from-other-mods/space-exploration/entity/gravimetrics-laboratory/gravimetrics-laboratory-working.png",
+            filename = "__lars_advance_space_graphics__/graphics/from-other-mods/space-exploration/entity/gravimetrics-laboratory/gravimetrics-laboratory-working.png",
             width = 24,
             height = 24,
             frame_count = 1,
@@ -238,7 +238,7 @@ data:extend({
   {
     type = "item",
     name = "lars-particle-accelerator",
-    icon = "__lars_advance_space__/graphics/from-other-mods/space-exploration/icon-particle-accelerator.png",
+    icon = "__lars_advance_space_graphics__/graphics/from-other-mods/space-exploration/icon-particle-accelerator.png",
     icon_size = 64,
     subgroup = "lars-particle-machine",
     order = "b",
@@ -249,7 +249,7 @@ data:extend({
   {
     type = "assembling-machine",
     name = "lars-particle-accelerator",
-    icon = "__lars_advance_space__/graphics/from-other-mods/space-exploration/icon-particle-accelerator.png",
+    icon = "__lars_advance_space_graphics__/graphics/from-other-mods/space-exploration/icon-particle-accelerator.png",
     icon_size = 64,
     flags = {"placeable-neutral","placeable-player", "player-creation"},
     minable = {mining_time = 1, result = "lars-particle-accelerator"},
@@ -338,7 +338,7 @@ data:extend({
         layers =
         {
           {
-            filename = "__lars_advance_space__/graphics/from-other-mods/space-exploration/entity/particle-accelerator/particle-accelerator.png",
+            filename = "__lars_advance_space_graphics__/graphics/from-other-mods/space-exploration/entity/particle-accelerator/particle-accelerator.png",
             priority = "high",
             width = 3540/6,
             height = 4032/6,
@@ -350,7 +350,7 @@ data:extend({
           },
           {
             draw_as_shadow = true,
-            filename = "__lars_advance_space__/graphics/from-other-mods/space-exploration/entity/particle-accelerator/particle-accelerator-shadow.png",
+            filename = "__lars_advance_space_graphics__/graphics/from-other-mods/space-exploration/entity/particle-accelerator/particle-accelerator-shadow.png",
             priority = "high",
             width = 692,
             height = 526,

@@ -3,7 +3,7 @@ data:extend({
     -- 光帆燃料
     type = "recipe",
     name = "lars-light-sail-fuel",
-    icon = "__lars_advance_space__/graphics/from-other-mods/space-exploration/icon-methane-gas.png",
+    icon = "__lars_advance_space_graphics__/graphics/from-other-mods/space-exploration/icon-methane-gas.png",
     icon_size = 64,
     energy_required = 1,
     --enabled = false,
@@ -41,7 +41,7 @@ data:extend({
     -- 光帆发射器
     type = "recipe",
     name = "lars-rocket-launcher-vulcanus",
-    icon = "__lars_advance_space__/graphics/from-other-mods/space-exploration/icon-delivery-cannon.png",
+    icon = "__lars_advance_space_graphics__/graphics/from-other-mods/space-exploration/icon-delivery-cannon.png",
     icon_size = 64,
     energy_required = 40,
     enabled = false,
