@@ -184,7 +184,7 @@ data:extend({
     type = "technology",
     name = "lars-complicated-casting-1",
     icon_size = 256,
-    icon = "__lars_advance_space__/graphics/from-other-mods/space-exploration/technology-pyroflux-smelting.png",
+    icon = "__lars_advance_space_graphics__/graphics/from-other-mods/space-exploration/technology-pyroflux-smelting.png",
     effects = {
       {type = "unlock-recipe", recipe = "lars-iron-gear-wheel-casting"},
       {type = "unlock-recipe", recipe = "lars-bob-steel-gear-wheel-casting"},
@@ -219,7 +219,7 @@ data:extend({
     type = "technology",
     name = "lars-complicated-casting-2",
     icon_size = 256,
-    icon = "__lars_advance_space__/graphics/from-other-mods/space-exploration/technology-pyroflux-smelting.png",
+    icon = "__lars_advance_space_graphics__/graphics/from-other-mods/space-exploration/technology-pyroflux-smelting.png",
     effects = {
       {type = "unlock-recipe", recipe = "lars-low-density-structure-casting"},
       {type = "unlock-recipe", recipe = "lars-heat-shield-tile-casting-1"},
@@ -256,7 +256,7 @@ data:extend({
     type = "technology",
     name = "lars-complicated-casting-3",
     icon_size = 256,
-    icon = "__lars_advance_space__/graphics/from-other-mods/space-exploration/technology-pyroflux-smelting.png",
+    icon = "__lars_advance_space_graphics__/graphics/from-other-mods/space-exploration/technology-pyroflux-smelting.png",
     effects = {
       {type = "unlock-recipe", recipe = "lars-bob-nitinol-gear-wheel-casting"},
       {type = "unlock-recipe", recipe = "lars-bob-nitinol-bearing-casting"},
@@ -315,7 +315,7 @@ data:extend({
     type = "technology",
     name = "lars-photon-catalysator",
     icon_size = 128,
-    icon = "__lars_advance_space__/graphics/from-other-mods/space-exploration/technology-gravimetrics-laboratory.png",
+    icon = "__lars_advance_space_graphics__/graphics/from-other-mods/space-exploration/technology-gravimetrics-laboratory.png",
     effects = {
       {type = "unlock-recipe", recipe = "lars-photon-catch"},
       {type = "unlock-recipe", recipe = "lars-particle-laboratory"},
@@ -341,7 +341,7 @@ data:extend({
     type = "technology",
     name = "lars-photon-storage",
     icon_size = 128,
-    icon = "__lars_advance_space__/graphics/from-other-mods/space-exploration/technology-observation-frame-infrared.png",
+    icon = "__lars_advance_space_graphics__/graphics/from-other-mods/space-exploration/technology-observation-frame-infrared.png",
     effects = {
       {type = "unlock-recipe", recipe = "lars-yttrium-silicate"},
       {type = "unlock-recipe", recipe = "lars-photon-storage"},
@@ -371,7 +371,7 @@ data:extend({
     type = "technology",
     name = "lars-photoelectric-effect",
     icon_size = 128,
-    icon = "__lars_advance_space__/graphics/from-other-mods/space-exploration/technology-naquium-processor.png",
+    icon = "__lars_advance_space_graphics__/graphics/from-other-mods/space-exploration/technology-naquium-processor.png",
     effects = {
       {type = "unlock-recipe", recipe = "lars-photoelectric-plate"},
       {type = "unlock-recipe", recipe = "lars-photoelectric-effect"},
@@ -398,7 +398,7 @@ data:extend({
     type = "technology",
     name = "lars-particle-accelerator",
     icon_size = 128,
-    icon = "__lars_advance_space__/graphics/from-other-mods/space-exploration/technology-particle-accelerator.png",
+    icon = "__lars_advance_space_graphics__/graphics/from-other-mods/space-exploration/technology-particle-accelerator.png",
     effects = {
       {type = "unlock-recipe", recipe = "lars-particle-accelerator"},
       {type = "unlock-recipe", recipe = "lars-electron-speedup"},
@@ -425,7 +425,7 @@ data:extend({
     type = "technology",
     name = "lars-photon-catalysator-casting-1",
     icon_size = 128,
-    icon = "__lars_advance_space__/graphics/from-other-mods/space-exploration/technology-material-2.png",
+    icon = "__lars_advance_space_graphics__/graphics/from-other-mods/space-exploration/technology-material-2.png",
     effects = {
       {type = "unlock-recipe", recipe = "lars-solder-mix-casting-1"},
       {type = "unlock-recipe", recipe = "lars-solder-mix-casting-2"},
@@ -460,7 +460,7 @@ data:extend({
     type = "technology",
     name = "lars-photon-catalysator-casting-2",
     icon_size = 128,
-    icon = "__lars_advance_space__/graphics/from-other-mods/space-exploration/technology-material-2.png",
+    icon = "__lars_advance_space_graphics__/graphics/from-other-mods/space-exploration/technology-material-2.png",
     effects = {
       {type = "unlock-recipe", recipe = "lars-solder-mix-casting-3"},
       {type = "unlock-recipe", recipe = "lars-bronze-mix-casting-3"},
@@ -495,7 +495,7 @@ data:extend({
     type = "technology",
     name = "lars-photon-catalysator-casting-3",
     icon_size = 128,
-    icon = "__lars_advance_space__/graphics/from-other-mods/space-exploration/technology-material-2.png",
+    icon = "__lars_advance_space_graphics__/graphics/from-other-mods/space-exploration/technology-material-2.png",
     effects = {
       {type = "unlock-recipe", recipe = "lars-brass-mix-casting-3"},
       {type = "unlock-recipe", recipe = "lars-nitinol-mix-casting-1"},
@@ -559,7 +559,7 @@ data:extend({
     type = "technology",
     name = "lars-rocket-launcher-vulcanus",
     icon_size = 128,
-    icon = "__lars_advance_space__/graphics/from-other-mods/space-exploration/technology-delivery-cannon.png",
+    icon = "__lars_advance_space_graphics__/graphics/from-other-mods/space-exploration/technology-delivery-cannon.png",
     effects = {
       {type = "unlock-recipe", recipe = "lars-light-sail-fuel"},
       {type = "unlock-recipe", recipe = "lars-rocket-launcher-vulcanus"},

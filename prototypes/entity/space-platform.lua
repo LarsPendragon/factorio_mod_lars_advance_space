@@ -141,7 +141,7 @@ data:extend({
   {
     type = "item",
     name = "lars-space-ray-receiver",
-    icon = "__lars_advance_space__/graphics/from-other-mods/space-exploration/icon-telescope-radio.png",
+    icon = "__lars_advance_space_graphics__/graphics/from-other-mods/space-exploration/icon-telescope-radio.png",
     icon_size = 64,
     subgroup = "space-platform",
     order = "r-a[ray-receiver]",
@@ -151,7 +151,7 @@ data:extend({
   {
     type = "assembling-machine",
     name = "lars-space-ray-receiver",
-    icon = "__lars_advance_space__/graphics/from-other-mods/space-exploration/icon-telescope-radio.png",
+    icon = "__lars_advance_space_graphics__/graphics/from-other-mods/space-exploration/icon-telescope-radio.png",
     icon_size = 64,
     flags = {"placeable-neutral","placeable-player", "player-creation"},
     minable = {mining_time = 1, "lars-space-ray-receiver"},
@@ -228,7 +228,7 @@ data:extend({
         layers =
         {
           {
-            filename = "__lars_advance_space__/graphics/from-other-mods/space-exploration/entity/telescope-radio/telescope-radio.png",
+            filename = "__lars_advance_space_graphics__/graphics/from-other-mods/space-exploration/entity/telescope-radio/telescope-radio.png",
             priority = "high",
             width = 4688/8,
             height = 5440/8,
@@ -240,7 +240,7 @@ data:extend({
           },
           {
             draw_as_shadow = true,
-            filename = "__lars_advance_space__/graphics/from-other-mods/space-exploration/entity/telescope-radio/telescope-radio-shadow.png",
+            filename = "__lars_advance_space_graphics__/graphics/from-other-mods/space-exploration/entity/telescope-radio/telescope-radio-shadow.png",
             priority = "high",
             width = 5440/8,
             height = 4800/8,

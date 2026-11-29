@@ -14,7 +14,7 @@ data:extend({
   {
     type = "item",
     name = "lars-rocket-launcher-vulcanus",
-    icon = "__lars_advance_space__/graphics/from-other-mods/space-exploration/icon-delivery-cannon.png",
+    icon = "__lars_advance_space_graphics__/graphics/from-other-mods/space-exploration/icon-delivery-cannon.png",
     icon_size = 64,
     subgroup = "space-interactors",
     order = "a[rocket-silo]-d",
@@ -32,7 +32,7 @@ data:extend({
       mining_time = 0.5,
       result = "lars-rocket-launcher-vulcanus",
     },
-    icon = "__lars_advance_space__/graphics/from-other-mods/space-exploration/icon-delivery-cannon.png",
+    icon = "__lars_advance_space_graphics__/graphics/from-other-mods/space-exploration/icon-delivery-cannon.png",
     icon_size = 64,
     subgroup = "space-interactors",
     order = "a[rocket-silo]-d",
@@ -96,7 +96,7 @@ data:extend({
         layers =
         {
           {
-            filename = "__lars_advance_space__/graphics/from-other-mods/space-exploration/entity/delivery-cannon/delivery-cannon.png",
+            filename = "__lars_advance_space_graphics__/graphics/from-other-mods/space-exploration/entity/delivery-cannon/delivery-cannon.png",
             frame_count = 1,
             line_length = 1,
             width = 320,
@@ -106,7 +106,7 @@ data:extend({
           },
           {
             draw_as_shadow = true,
-            filename = "__lars_advance_space__/graphics/from-other-mods/space-exploration/entity/delivery-cannon/delivery-cannon-shadow.png",
+            filename = "__lars_advance_space_graphics__/graphics/from-other-mods/space-exploration/entity/delivery-cannon/delivery-cannon-shadow.png",
             shift = { 1.25, 1/32 },
             width = 470,
             height = 306,
@@ -160,7 +160,7 @@ data:extend({
     hidden = true,
     animations = {
       {
-        filename = "__lars_advance_space__/graphics/from-other-mods/space-exploration/entity/delivery-cannon/delivery-cannon-beam.png",
+        filename = "__lars_advance_space_graphics__/graphics/from-other-mods/space-exploration/entity/delivery-cannon/delivery-cannon-beam.png",
         frame_count = 6,
         height = 1,
         priority = "extra-high",
@@ -195,12 +195,12 @@ data:extend({
     name = "lars-rocket-launcher-vulcanus-capsule-artillery-projectile",
     subgroup = "ammo-effects",
     hidden = true,
-    icon = "__lars_advance_space__/graphics/from-other-mods/space-exploration/icon-delivery-cannon-capsule.png",
+    icon = "__lars_advance_space_graphics__/graphics/from-other-mods/space-exploration/icon-delivery-cannon-capsule.png",
     icon_size = 64,
     acceleration = 0,
     rotatable = false,
     picture = {
-      filename = "__lars_advance_space__/graphics/from-other-mods/space-exploration/entity/delivery-cannon/delivery-cannon-capsule.png",
+      filename = "__lars_advance_space_graphics__/graphics/from-other-mods/space-exploration/entity/delivery-cannon/delivery-cannon-capsule.png",
       width = 58,
       height = 94,
       priority = "high",
@@ -250,7 +250,7 @@ data:extend({
     rotatable = false,
     animation = {
       draw_as_shadow = true,
-      filename = "__lars_advance_space__/graphics/from-other-mods/space-exploration/entity/delivery-cannon/delivery-cannon-capsule-shadow.png",
+      filename = "__lars_advance_space_graphics__/graphics/from-other-mods/space-exploration/entity/delivery-cannon/delivery-cannon-capsule-shadow.png",
       frame_count = 1,
       width = 98,
       height = 50,

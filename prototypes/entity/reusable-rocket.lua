@@ -14,7 +14,7 @@ data:extend({
   {
     type = "item",
     name = "lars-rocket-launcher-reusable",
-    icon = "__lars_advance_space__/graphics/from-other-mods/space-exploration/icon-rocket-launch-pad.png",
+    icon = "__lars_advance_space_graphics__/graphics/from-other-mods/space-exploration/icon-rocket-launch-pad.png",
     icon_size = 64,
     subgroup = "space-interactors",
     order = "a[rocket-silo]-c",
@@ -32,7 +32,7 @@ data:extend({
     rocket_entity = "lars-cargo-rocket",
     fixed_recipe = "lars-rocket-part-vulcanus",
     order = "a[rocket-silo]-c",
-    icon = "__lars_advance_space__/graphics/from-other-mods/space-exploration/icon-rocket-launch-pad.png",
+    icon = "__lars_advance_space_graphics__/graphics/from-other-mods/space-exploration/icon-rocket-launch-pad.png",
     flags = {"placeable-player", "player-creation"},
     minable = {mining_time = 1, result = "lars-rocket-launcher-vulcanus"},
     selectable_in_game = true,
@@ -127,7 +127,7 @@ data:extend({
 
     shadow_sprite = 
     {
-      filename = "__lars_advance_space__/graphics/from-other-mods/space-exploration/entity/rocket-launch-pad/00-rocket-silo-shadow.png",
+      filename = "__lars_advance_space_graphics__/graphics/from-other-mods/space-exploration/entity/rocket-launch-pad/00-rocket-silo-shadow.png",
       priority = "medium",
       width = 410,
       height = 510,
@@ -139,7 +139,7 @@ data:extend({
 
     hole_sprite =
     {
-      filename = "__lars_advance_space__/graphics/from-other-mods/space-exploration/entity/rocket-launch-pad/01-rocket-silo-hole.png",
+      filename = "__lars_advance_space_graphics__/graphics/from-other-mods/space-exploration/entity/rocket-launch-pad/01-rocket-silo-hole.png",
       width = 400,
       height = 270,
       shift = util.by_pixel(-5, 16 + silo_offset_px),
@@ -147,7 +147,7 @@ data:extend({
     },
     hole_light_sprite =
     {
-      filename = "__lars_advance_space__/graphics/from-other-mods/space-exploration/entity/rocket-launch-pad/01-rocket-silo-hole-light.png",
+      filename = "__lars_advance_space_graphics__/graphics/from-other-mods/space-exploration/entity/rocket-launch-pad/01-rocket-silo-hole-light.png",
       width = 400,
       height = 270,
       shift = util.by_pixel(-5, 16 + silo_offset_px),
@@ -157,7 +157,7 @@ data:extend({
 
     rocket_shadow_overlay_sprite =
     {
-      filename = "__lars_advance_space__/graphics/from-other-mods/space-exploration/entity/rocket-launch-pad/03-rocket-over-shadow-over-rocket.png",
+      filename = "__lars_advance_space_graphics__/graphics/from-other-mods/space-exploration/entity/rocket-launch-pad/03-rocket-over-shadow-over-rocket.png",
       width = 426,
       height = 288,
       shift = util.by_pixel(-2, 21 + silo_offset_px),
@@ -165,7 +165,7 @@ data:extend({
     },
     rocket_glow_overlay_sprite =
     {
-      filename = "__lars_advance_space__/graphics/from-other-mods/space-exploration/entity/rocket-launch-pad/03-rocket-over-glow.png",
+      filename = "__lars_advance_space_graphics__/graphics/from-other-mods/space-exploration/entity/rocket-launch-pad/03-rocket-over-glow.png",
       blend_mode = "additive",
       width = 434,
       height = 446,
@@ -176,7 +176,7 @@ data:extend({
 
     door_back_sprite =
     {
-      filename = "__lars_advance_space__/graphics/from-other-mods/space-exploration/entity/rocket-launch-pad/04-door-back.png",
+      filename = "__lars_advance_space_graphics__/graphics/from-other-mods/space-exploration/entity/rocket-launch-pad/04-door-back.png",
       width = 312,
       height = 286,
       shift = util.by_pixel(28.5, 4 + silo_offset_px),
@@ -185,7 +185,7 @@ data:extend({
     door_back_open_offset = {1.8, -1.8 * 0.43299225},
     door_front_sprite =
     {
-      filename = "__lars_advance_space__/graphics/from-other-mods/space-exploration/entity/rocket-launch-pad/05-door-front.png",
+      filename = "__lars_advance_space_graphics__/graphics/from-other-mods/space-exploration/entity/rocket-launch-pad/05-door-front.png",
       width = 332,
       height = 300,
       shift = util.by_pixel(-34.5, 24.5 + silo_offset_px),
@@ -195,7 +195,7 @@ data:extend({
 
     base_day_sprite =
     {
-      filename = "__lars_advance_space__/graphics/from-other-mods/space-exploration/entity/rocket-launch-pad/06-rocket-silo.png",
+      filename = "__lars_advance_space_graphics__/graphics/from-other-mods/space-exploration/entity/rocket-launch-pad/06-rocket-silo.png",
       width = 704,
       height = 736,
       shift = util.by_pixel(0, -8),
@@ -208,49 +208,49 @@ data:extend({
       layers =
       {
         {
-          filename = "__lars_advance_space__/graphics/from-other-mods/space-exploration/entity/rocket-launch-pad/07-red-lights-back/red-light.png",
+          filename = "__lars_advance_space_graphics__/graphics/from-other-mods/space-exploration/entity/rocket-launch-pad/07-red-lights-back/red-light.png",
           width = 32,
           height = 32,
           shift = {1.34375, 0.28125-1.375 + silo_offset_px/32},
           scale = 0.5
         },
         {
-          filename = "__lars_advance_space__/graphics/from-other-mods/space-exploration/entity/rocket-launch-pad/07-red-lights-back/red-light.png",
+          filename = "__lars_advance_space_graphics__/graphics/from-other-mods/space-exploration/entity/rocket-launch-pad/07-red-lights-back/red-light.png",
           width = 32,
           height = 32,
           shift = {2.3125, 0.9375-1.375 + silo_offset_px/32},
           scale = 0.5
         },
         {
-          filename = "__lars_advance_space__/graphics/from-other-mods/space-exploration/entity/rocket-launch-pad/07-red-lights-back/red-light.png",
+          filename = "__lars_advance_space_graphics__/graphics/from-other-mods/space-exploration/entity/rocket-launch-pad/07-red-lights-back/red-light.png",
           width = 32,
           height = 32,
           shift = {2.65625, 1.90625-1.375 + silo_offset_px/32},
           scale = 0.5
         },
         {
-          filename = "__lars_advance_space__/graphics/from-other-mods/space-exploration/entity/rocket-launch-pad/07-red-lights-back/red-light.png",
+          filename = "__lars_advance_space_graphics__/graphics/from-other-mods/space-exploration/entity/rocket-launch-pad/07-red-lights-back/red-light.png",
           width = 32,
           height = 32,
           shift = {-2.65625, 1.90625-1.375 + silo_offset_px/32},
           scale = 0.5
         },
         {
-          filename = "__lars_advance_space__/graphics/from-other-mods/space-exploration/entity/rocket-launch-pad/07-red-lights-back/red-light.png",
+          filename = "__lars_advance_space_graphics__/graphics/from-other-mods/space-exploration/entity/rocket-launch-pad/07-red-lights-back/red-light.png",
           width = 32,
           height = 32,
           shift = {-2.3125, 0.9375-1.375 + silo_offset_px/32},
           scale = 0.5
         },
         {
-          filename = "__lars_advance_space__/graphics/from-other-mods/space-exploration/entity/rocket-launch-pad/07-red-lights-back/red-light.png",
+          filename = "__lars_advance_space_graphics__/graphics/from-other-mods/space-exploration/entity/rocket-launch-pad/07-red-lights-back/red-light.png",
           width = 32,
           height = 32,
           shift = {-1.34375, 0.28125-1.375 + silo_offset_px/32},
           scale = 0.5
         },
         {
-          filename = "__lars_advance_space__/graphics/from-other-mods/space-exploration/entity/rocket-launch-pad/07-red-lights-back/red-light.png",
+          filename = "__lars_advance_space_graphics__/graphics/from-other-mods/space-exploration/entity/rocket-launch-pad/07-red-lights-back/red-light.png",
           width = 32,
           height = 32,
           shift = {0, 0-1.375 + silo_offset_px/32},
@@ -264,35 +264,35 @@ data:extend({
       layers =
       {
         {
-          filename = "__lars_advance_space__/graphics/from-other-mods/space-exploration/entity/rocket-launch-pad/07-red-lights-back/red-light.png",
+          filename = "__lars_advance_space_graphics__/graphics/from-other-mods/space-exploration/entity/rocket-launch-pad/07-red-lights-back/red-light.png",
           width = 32,
           height = 32,
           shift = {2.3125, 2.8125-1.375 + silo_offset_px/32},
           scale = 0.5
         },
         {
-          filename = "__lars_advance_space__/graphics/from-other-mods/space-exploration/entity/rocket-launch-pad/07-red-lights-back/red-light.png",
+          filename = "__lars_advance_space_graphics__/graphics/from-other-mods/space-exploration/entity/rocket-launch-pad/07-red-lights-back/red-light.png",
           width = 32,
           height = 32,
           shift = {1.34375, 3.40625-1.375 + silo_offset_px/32},
           scale = 0.5
         },
         {
-          filename = "__lars_advance_space__/graphics/from-other-mods/space-exploration/entity/rocket-launch-pad/07-red-lights-back/red-light.png",
+          filename = "__lars_advance_space_graphics__/graphics/from-other-mods/space-exploration/entity/rocket-launch-pad/07-red-lights-back/red-light.png",
           width = 32,
           height = 32,
           shift = {0, 3.75-1.375 + silo_offset_px/32},
           scale = 0.5
         },
         {
-          filename = "__lars_advance_space__/graphics/from-other-mods/space-exploration/entity/rocket-launch-pad/07-red-lights-back/red-light.png",
+          filename = "__lars_advance_space_graphics__/graphics/from-other-mods/space-exploration/entity/rocket-launch-pad/07-red-lights-back/red-light.png",
           width = 32,
           height = 32,
           shift = {0, 3.75-1.375 + silo_offset_px/32},
           scale = 0.5
         },
         {
-          filename = "__lars_advance_space__/graphics/from-other-mods/space-exploration/entity/rocket-launch-pad/07-red-lights-back/red-light.png",
+          filename = "__lars_advance_space_graphics__/graphics/from-other-mods/space-exploration/entity/rocket-launch-pad/07-red-lights-back/red-light.png",
           width = 32,
           height = 32,
           shift = {-2.3125, 2.8125-1.375 + silo_offset_px/32},
@@ -302,7 +302,7 @@ data:extend({
     },
     satellite_animation =
     {
-      filename = "__lars_advance_space__/graphics/from-other-mods/space-exploration/entity/rocket-launch-pad/15-rocket-silo-turbine.png",
+      filename = "__lars_advance_space_graphics__/graphics/from-other-mods/space-exploration/entity/rocket-launch-pad/15-rocket-silo-turbine.png",
       priority = "medium",
       width = 392/4,
       height = 288/8,
@@ -315,7 +315,7 @@ data:extend({
 
     arm_01_back_animation =
     {
-      filename = "__lars_advance_space__/graphics/from-other-mods/space-exploration/entity/rocket-launch-pad/08-rocket-silo-arms-back.png",
+      filename = "__lars_advance_space_graphics__/graphics/from-other-mods/space-exploration/entity/rocket-launch-pad/08-rocket-silo-arms-back.png",
       priority = "medium",
       width = 128,
       height = 150,
@@ -328,7 +328,7 @@ data:extend({
 
     arm_02_right_animation =
     {
-      filename = "__lars_advance_space__/graphics/from-other-mods/space-exploration/entity/rocket-launch-pad/08-rocket-silo-arms-right.png",
+      filename = "__lars_advance_space_graphics__/graphics/from-other-mods/space-exploration/entity/rocket-launch-pad/08-rocket-silo-arms-right.png",
       priority = "medium",
       width = 182,
       height = 188,
@@ -341,7 +341,7 @@ data:extend({
 
     arm_03_front_animation =
     {
-      filename = "__lars_advance_space__/graphics/from-other-mods/space-exploration/entity/rocket-launch-pad/13-rocket-silo-arms-front.png",
+      filename = "__lars_advance_space_graphics__/graphics/from-other-mods/space-exploration/entity/rocket-launch-pad/13-rocket-silo-arms-front.png",
       priority = "medium",
       width = 126,
       height = 228,
@@ -354,7 +354,7 @@ data:extend({
 
     base_front_sprite =
     {
-      filename = "__lars_advance_space__/graphics/from-other-mods/space-exploration/entity/rocket-launch-pad/14-rocket-silo-front.png",
+      filename = "__lars_advance_space_graphics__/graphics/from-other-mods/space-exploration/entity/rocket-launch-pad/14-rocket-silo-front.png",
       width = 704,
       height = 448,
       shift = util.by_pixel(0, 64),

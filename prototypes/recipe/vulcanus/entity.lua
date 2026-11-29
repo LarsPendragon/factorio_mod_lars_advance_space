@@ -28,7 +28,7 @@ data:extend({
     -- 粒子实验室
     type = "recipe",
     name = "lars-particle-laboratory",
-    icon = "__lars_advance_space__/graphics/from-other-mods/space-exploration/icon-gravimetrics-laboratory.png",
+    icon = "__lars_advance_space_graphics__/graphics/from-other-mods/space-exploration/icon-gravimetrics-laboratory.png",
     icon_size = 64,
     subgroup = "lars-particle-machine",
     order = "a",
@@ -52,7 +52,7 @@ data:extend({
     -- 粒子加速器
     type = "recipe",
     name = "lars-particle-accelerator",
-    icon = "__lars_advance_space__/graphics/from-other-mods/space-exploration/icon-particle-accelerator.png",
+    icon = "__lars_advance_space_graphics__/graphics/from-other-mods/space-exploration/icon-particle-accelerator.png",
     icon_size = 64,
     subgroup = "lars-particle-machine",
     order = "b",

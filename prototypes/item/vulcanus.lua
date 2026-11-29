@@ -218,7 +218,7 @@ data:extend({
     -- 光子
     type = "fluid",
     name = "lars-photon",
-    icon = "__lars_advance_space__/graphics/from-other-mods/space-exploration/icon-starfield-sparse.png",
+    icon = "__lars_advance_space_graphics__/graphics/from-other-mods/space-exploration/icon-starfield-sparse.png",
     icon_size = 64,
     subgroup = "lars-particle",
     order = "b[photon]-a[base]-a",
@@ -266,7 +266,7 @@ data:extend({
     -- 光帆燃料
     type = "fluid",
     name = "lars-light-sail-fuel",
-    icon = "__lars_advance_space__/graphics/from-other-mods/space-exploration/icon-methane-gas.png",
+    icon = "__lars_advance_space_graphics__/graphics/from-other-mods/space-exploration/icon-methane-gas.png",
     icon_size = 64,
     subgroup = "lars-particle",
     order = "b[photon]-e[fluid]",
@@ -312,7 +312,7 @@ data:extend({
     -- 光子催化剂
     type = "item",
     name = "lars-photon-catalysator",
-    icon = "__lars_advance_space__/graphics/from-other-mods/space-exploration/icon-material-2.png",
+    icon = "__lars_advance_space_graphics__/graphics/from-other-mods/space-exploration/icon-material-2.png",
     subgroup = "lars-particle",
     order = "b[photon]-b",
     stack_size = 100,
@@ -325,7 +325,7 @@ data:extend({
     -- 光容器
     type = "item",
     name = "lars-yttrium-silicate",
-    icon = "__lars_advance_space__/graphics/from-other-mods/space-exploration/icon-observation-frame.png",
+    icon = "__lars_advance_space_graphics__/graphics/from-other-mods/space-exploration/icon-observation-frame.png",
     icon_size = 64,
     subgroup = "lars-particle",
     order = "b[photon]-c",
@@ -339,7 +339,7 @@ data:extend({
     -- 存储光子的光容器
     type = "item",
     name = "lars-yttrium-silicate-full",
-    icon = "__lars_advance_space__/graphics/from-other-mods/space-exploration/icon-observation-frame-infrared.png",
+    icon = "__lars_advance_space_graphics__/graphics/from-other-mods/space-exploration/icon-observation-frame-infrared.png",
     icon_size = 64,
     subgroup = "lars-particle",
     order = "b[photon]-d",
@@ -355,7 +355,7 @@ data:extend({
     -- 光电基板
     type = "item",
     name = "lars-photoelectric-plate",
-    icon = "__lars_advance_space__/graphics/from-other-mods/space-exploration/icon-naquium-processor.png",
+    icon = "__lars_advance_space_graphics__/graphics/from-other-mods/space-exploration/icon-naquium-processor.png",
     icon_size = 64,
     subgroup = "lars-particle",
     order = "c[electron]-b",
